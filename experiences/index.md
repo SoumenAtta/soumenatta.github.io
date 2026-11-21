@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Experiences
-lede: "Research and teaching experience across Finland, France, the Czech Republic, Slovenia, and India."
+lede: "Research and teaching experience across Finland, Iceland, the Netherlands, Portugal, France, the Czech Republic, Poland, Slovenia, and India."
 subnav:
   - title: All Experiences
     url: /experiences

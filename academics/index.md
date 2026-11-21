@@ -32,8 +32,8 @@ lede: "Educational qualifications and academic achievements."
 <ol class="entry-list">
   <li class="entry">
     <div class="entry__body">
-      <div class="entry__title">Postdoctoral Researcher (Career Stage II) in Well-being and Multiobjective Optimization</div>
-      <div class="entry__meta">Faculty of Information Technology, University of Jyväskylä, Finland · Aug 2024 – present</div>
+      <div class="entry__title">Postdoctoral Researcher (Career Stage II) in Well-being and Multi-objective Optimization</div>
+      <div class="entry__meta">Faculty of Information Technology and JYU.Well, University of Jyväskylä, Finland · 15 Aug 2024 – present</div>
     </div>
   </li>
   <li class="entry">
@@ -57,7 +57,7 @@ lede: "Educational qualifications and academic achievements."
   <li class="entry">
     <div class="entry__body">
       <div class="entry__title">Exchange Ph.D. Student</div>
-      <div class="entry__meta">Faculty of Mathematics and Computer Science, University of Łódź, Poland, via the Erasmus+ Credit Mobility Programme · Feb 16 – Jun 30, 2016</div>
+      <div class="entry__meta">Faculty of Mathematics and Computer Science, University of Łódź, Poland, via the Erasmus+ Credit Mobility Programme · 15 Feb – 30 Jun 2016</div>
     </div>
   </li>
   <li class="entry">
