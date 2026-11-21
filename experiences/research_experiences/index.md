@@ -26,4 +26,4 @@ subnav:
 
 **18 January – 20 March 2027 · KIT – Karlsruhe Institute of Technology, Germany**
 
-Funded by the JYU Mobility funding for strengthening international networking 2027. Host: Prof. Stefan Nickel.
+Funded by the JYU Mobility funding for strengthening international networking 2027.
