@@ -78,3 +78,10 @@
   path: "/datasets/rbssrp/"
   paper: "Base selection and synchronized home-care routing under shared travel disruptions: An exact formulation and a matheuristic"
   venue: "Supplementary benchmark data · 48 instances · initial plans · Gurobi and matheuristic comparison"
+
+- code: "HybPriCare-QJM"
+  title: "An Integrated Geospatial Dataset for Hybrid Primary-Care Network Design and Digital Vulnerability Analysis"
+  external_url: "https://zenodo.org/records/22232373"
+  paper: "HybPriCare-QJM v1.0: An Integrated Geospatial Dataset for Hybrid Primary-Care Network Design and Digital Vulnerability Analysis"
+  venue: "Zenodo · Version 1.0 · 25 November 2026"
+  doi: "10.5281/zenodo.22232373"

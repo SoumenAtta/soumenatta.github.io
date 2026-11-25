@@ -10,7 +10,11 @@ lede: "Benchmark instances and supplementary material accompanying published res
   <h3>{{ d.code }}</h3>
   <p>{{ d.paper }}</p>
   <div class="card__meta">{{ d.venue }}</div>
+  {% if d.external_url %}
+  <a class="card__link" href="{{ d.external_url }}" target="_blank" rel="noopener noreferrer" aria-label="Open {{ d.code }} data set (opens in a new tab)">Open data set</a>
+  {% else %}
   <a class="card__link" href="{{ d.path | relative_url }}">Open data set</a>
+  {% endif %}
 </div>
 {% endfor %}
 </div>
